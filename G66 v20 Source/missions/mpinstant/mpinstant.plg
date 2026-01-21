@@ -1,0 +1,38 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: mpinstant - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\DOCUME~1\JAMESM~1\LOCALS~1\Temp\RSP58.tmp" with contents
+[
+/nologo /ML /W3 /GX /Zi /O2 /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /Fp"Release/mpinstant66.pch" /YX /Fo"Release/" /Fd"Release/" /FD /c 
+"D:\My Projects\G66 v20 Source\missions\mpinstant\MPInstant66.cpp"
+]
+Creating command line "cl.exe @C:\DOCUME~1\JAMESM~1\LOCALS~1\Temp\RSP58.tmp" 
+Creating temporary file "C:\DOCUME~1\JAMESM~1\LOCALS~1\Temp\RSP59.tmp" with contents
+[
+kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib ..\..\debug\bzone.lib /nologo /subsystem:windows /dll /incremental:no /pdb:"Release/mpinstant66.pdb" /machine:I386 /out:"..\..\debug\missions\mpinstant66.dll" /implib:"Release/mpinstant66.lib" 
+".\Release\DllBaseNB.obj"
+".\Release\StartingVehicles.obj"
+".\Release\SubMission.obj"
+".\Release\Taunts.obj"
+".\Release\MPInstant66.obj"
+".\Release\StratInstant66.obj"
+]
+Creating command line "link.exe @C:\DOCUME~1\JAMESM~1\LOCALS~1\Temp\RSP59.tmp"
+<h3>Output Window</h3>
+Compiling...
+MPInstant66.cpp
+Linking...
+   Creating library Release/mpinstant66.lib and object Release/mpinstant66.exp
+
+
+
+<h3>Results</h3>
+mpinstant66.dll - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>
